@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact SWIFT Gaming with questions or suggestions.">
+  <title>Contact Us | SWIFT Gaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="SWIFT Gaming home">
+    <img class="brand-logo" src="swift-gaming-logo.jpeg" alt="SWIFT Gaming logo">
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="teams.html">Teams &amp; Games</a>
+    <a href="tournament.html">Tournament Schedule</a>
+    <a href="news.html">News &amp; Events</a>
+    <a href="community.html">Join the Community</a>
+    <a href="about.html">About Us</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html" class="active">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-banner">
+    <p class="eyebrow">GET IN TOUCH</p>
+
+    <h1>Contact Us</h1>
+
+    <p>
+      Have a question or an idea for the community?
+      Send a message using the form below.
+    </p>
+  </section>
+
+  <section class="section narrow">
+
+    <h2>How Can We Help?</h2>
+    <p>
+      Use the form to share a question, suggest a game or event, or report
+      a problem with the website. A helpful message includes a clear subject
+      and enough detail for someone to understand your idea. Do not include
+      passwords or other private account information.
+    </p>
+
+    <h2>Before You Send a Message</h2>
+    <p>
+      You may want to check the <a href="faq.html">FAQ page</a> for common
+      questions or review the <a href="tournament.html">Tournament Schedule</a>
+      for information about sample events. For this classroom project, the
+      contact form displays a message but does not deliver or save it.
+    </p>
+
+    <form onsubmit="alert('Thanks for your message! This classroom demonstration does not send or save messages.'); return false;">
+
+      <label for="contact-name">Name</label>
+      <input id="contact-name" name="name" type="text" required>
+
+      <label for="contact-email">Email</label>
+      <input id="contact-email" name="email" type="email" required>
+
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" type="text" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button class="button" type="submit">SEND MESSAGE</button>
+
+      <p class="note">
+        This is a classroom demonstration; messages are not sent or saved.
+      </p>
+
+    </form>
+
+    <p>
+      For this project, you can also use the example address
+      <a href="mailto:info@swiftgaming.example">info@swiftgaming.example</a>.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  <div>
+    <strong>SWIFT <span>GAMING</span></strong>
+    <p>
+      Building a stronger gaming community through competition,
+      teamwork, and improvement.
+    </p>
+  </div>
+
+  <div>
+    <h2>Quick Links</h2>
+    <p>
+      <a href="index.html">Home</a> ·
+      <a href="tournament.html">Tournament Schedule</a> ·
+      <a href="community.html">Join the Community</a> ·
+      <a href="contact.html">Contact Us</a>
+    </p>
+  </div>
+
+  <p class="copyright">
+    © 2026 SWIFT Gaming. Student project website.
+  </p>
+</footer>
+
+</body>
+</html>

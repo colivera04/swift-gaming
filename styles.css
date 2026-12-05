@@ -1,0 +1,540 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #11151b;
+    --panel: #1c232d;
+    --panel2: #151b23;
+    --blue: #168cff;
+    --cyan: #58baff;
+    --text: #f3f7fc;
+    --muted: #b9c4d1;
+    --border: #344354;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--cyan);
+}
+
+a:hover {
+    color: white;
+}
+
+/* Header and Navigation */
+
+.site-header {
+    background: #0b0e13;
+    border-bottom: 2px solid var(--blue);
+    padding: 16px max(5%, calc((100% - 1200px)/2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 17px;
+}
+
+nav a {
+    color: #e5edf7;
+    text-decoration: none;
+    font-size: .88rem;
+    font-weight: bold;
+    padding: 7px 0;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--cyan);
+    border-bottom: 2px solid var(--blue);
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px 48px;
+}
+
+/* Home Page Hero */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+    padding: 62px 0;
+    min-height: 390px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    margin: 0;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+}
+
+.hero-copy > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 520px;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: .82rem;
+    margin-bottom: 8px;
+}
+
+.accent-line {
+    height: 4px;
+    width: 100px;
+    background: var(--blue);
+    margin: 22px 0;
+}
+
+/* Hero Image Area */
+
+.hero-art {
+    min-height: 270px;
+    border: 1px solid var(--blue);
+    border-radius: 12px;
+    background: radial-gradient(
+        ellipse at center,
+        #174a78 0%,
+        #12253a 35%,
+        #10141b 75%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 30px #087de633 inset;
+}
+
+.arena-logo {
+    font-size: 8rem;
+    font-weight: 900;
+    color: var(--cyan);
+    text-shadow: 0 0 25px #168cff;
+    line-height: 1.1;
+}
+
+.hero-art p {
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    border: 1px solid var(--blue);
+    background: #0d2943;
+    color: white;
+    padding: 11px 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: .9rem;
+}
+
+.button:hover {
+    background: var(--blue);
+    color: white;
+}
+
+/* Sections */
+
+.section {
+    padding: 34px 0;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+}
+
+.section-heading h2,
+.page-banner h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card-grid.four {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--blue);
+    background: var(--panel);
+    padding: 22px;
+    border-radius: 8px;
+}
+
+.card h2,
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.card a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Monthly Shoutouts */
+
+.shoutouts {
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+}
+
+.award-icon {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.note {
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+/* Callout Section */
+
+.callout {
+    text-align: center;
+    padding: 34px 20px;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.callout p {
+    color: var(--muted);
+}
+
+/* Page Banners */
+
+.page-banner {
+    margin: 36px 0 20px;
+    padding: 30px;
+    border-left: 4px solid var(--blue);
+    background: linear-gradient(100deg, #1b2b3d, var(--panel2));
+}
+
+.page-banner h1 {
+    font-size: 2.5rem;
+}
+
+.page-banner p:last-child {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* Narrow Sections and Forms */
+
+.narrow {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form {
+    background: var(--panel);
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+label,
+legend {
+    display: block;
+    font-weight: bold;
+    margin: 13px 0 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    background: #0e131a;
+    color: white;
+    border: 1px solid #526274;
+    border-radius: 4px;
+    font: inherit;
+}
+
+fieldset {
+    border: 1px solid var(--border);
+    margin: 20px 0;
+    padding: 12px;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: normal;
+}
+
+.choice input {
+    width: auto;
+}
+
+/* Tournament Table */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--panel);
+}
+
+caption {
+    text-align: left;
+    padding: 12px 0;
+    font-weight: bold;
+    color: var(--cyan);
+}
+
+th,
+td {
+    text-align: left;
+    padding: 13px;
+    border: 1px solid var(--border);
+}
+
+th {
+    background: #12375a;
+}
+
+tr:nth-child(even) {
+    background: #171e27;
+}
+
+/* Tags and Lists */
+
+.tag {
+    color: var(--cyan) !important;
+    font-size: .78rem;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.feature-list li {
+    margin: 12px 0;
+}
+
+/* FAQ */
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0 18px;
+}
+
+.faq-item h2 {
+    font-size: 1.2rem;
+}
+
+.faq-item p {
+    color: var(--muted);
+}
+
+/* Team and Tournament Pictures */
+
+.feature-image {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--blue);
+    border-radius: 10px;
+    background: var(--panel);
+    box-shadow: 0 0 22px #168cff22;
+}
+
+.feature-image img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+}
+
+.feature-image figcaption {
+    padding: 12px 16px;
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+/* Footer */
+
+footer {
+    border-top: 2px solid var(--blue);
+    background: #090c11;
+    padding: 30px max(5%, calc((100% - 1200px)/2));
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+footer strong {
+    font-size: 1.3rem;
+}
+
+footer strong span {
+    color: var(--cyan);
+}
+
+footer h2 {
+    font-size: 1rem;
+    color: var(--cyan);
+}
+
+footer p {
+    color: var(--muted);
+}
+
+footer a {
+    text-decoration: none;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    border-top: 1px solid #29313b;
+    padding-top: 14px;
+    text-align: center;
+    font-size: .85rem;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 900px) {
+    .card-grid.four {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-art {
+        min-height: 220px;
+    }
+}
+
+/* Phone Layout */
+
+@media (max-width: 560px) {
+    main {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .card-grid,
+    .card-grid.four {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header {
+        padding: 14px 16px;
+    }
+
+    nav {
+        gap: 8px 12px;
+    }
+
+    .page-banner {
+        padding: 22px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        padding: 25px 18px;
+    }
+
+    .copyright {
+        grid-column: auto;
+    }
+}
+
+/* Smaller Logo on Phones */
+
+@media (max-width: 600px) {
+    .brand-logo {
+        width: 180px;
+    }
+}
+
+
+/* News page mascot image */
+.news-feature-image {
+    max-width: 760px;
+    margin: 0 auto 28px;
+}
+
+.news-feature-image img {
+    max-height: 350px;
+    object-fit: contain;
+}

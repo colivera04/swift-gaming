@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Use the SWIFT Gaming community interest form to share your gaming interests.">
+  <title>Join the Community | SWIFT Gaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="SWIFT Gaming home">
+    <img class="brand-logo" src="swift-gaming-logo.jpeg" alt="SWIFT Gaming logo">
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="teams.html">Teams &amp; Games</a>
+    <a href="tournament.html">Tournament Schedule</a>
+    <a href="news.html">News &amp; Events</a>
+    <a href="community.html" class="active">Join the Community</a>
+    <a href="about.html">About Us</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-banner">
+    <p class="eyebrow">BECOME PART OF THE TEAM</p>
+    <h1>Join the Community</h1>
+    <p>Tell us a little about yourself and the games you enjoy.</p>
+  </section>
+
+  <section class="section narrow">
+
+    <h2>Community Interest Form</h2>
+
+    <p>
+      Complete the form below to show your interest in the
+      SWIFT Gaming community.
+    </p>
+
+    <h2>What to Expect</h2>
+    <p>
+      The goal of the community is to help players connect around shared
+      gaming interests. Members may enjoy casual play, cooperative sessions,
+      friendly competition, or simply discussing games with other players.
+    </p>
+    <p>
+      When completing the form, use an email address you can access and
+      choose the platform you play on most often. Your answers help describe
+      your interests for this classroom project. The form is a demonstration
+      and does not send your information to a real organization.
+    </p>
+
+    <form onsubmit="alert('Thanks for your interest! This is a classroom demonstration, so your information was not sent or saved.'); return false;">
+
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="game">Favorite game</label>
+      <input id="game" name="game" type="text" required>
+
+      <label for="platform">Gaming platform</label>
+      <select id="platform" name="platform" required>
+        <option value="">Choose a platform</option>
+        <option>PC</option>
+        <option>Xbox</option>
+        <option>PlayStation</option>
+        <option>Nintendo Switch</option>
+        <option>Mobile</option>
+        <option>Multiple platforms</option>
+      </select>
+
+      <fieldset>
+        <legend>What do you enjoy most?</legend>
+
+        <label class="choice">
+          <input type="radio" name="style" value="Competitive" required>
+          Competitive play
+        </label>
+
+        <label class="choice">
+          <input type="radio" name="style" value="Casual">
+          Casual gaming
+        </label>
+
+        <label class="choice">
+          <input type="radio" name="style" value="Cooperative">
+          Cooperative play
+        </label>
+      </fieldset>
+
+      <button class="button" type="submit">SUBMIT INTEREST</button>
+
+      <p class="note">
+        Classroom demo: this form does not send or save your information.
+      </p>
+
+    </form>
+
+    <h2>Community Guidelines</h2>
+    <ul class="feature-list">
+      <li>Respect players with different skill levels and backgrounds.</li>
+      <li>Communicate clearly and avoid insults or harassment.</li>
+      <li>Play fairly and follow the rules of the selected game.</li>
+      <li>Encourage teammates and treat mistakes as learning opportunities.</li>
+    </ul>
+
+  </section>
+
+</main>
+
+<footer>
+  <div>
+    <strong>SWIFT <span>GAMING</span></strong>
+    <p>
+      Building a stronger gaming community through competition,
+      teamwork, and improvement.
+    </p>
+  </div>
+
+  <div>
+    <h2>Quick Links</h2>
+    <p>
+      <a href="index.html">Home</a> ·
+      <a href="tournament.html">Tournament Schedule</a> ·
+      <a href="community.html">Join the Community</a> ·
+      <a href="contact.html">Contact Us</a>
+    </p>
+  </div>
+
+  <p class="copyright">
+    © 2026 SWIFT Gaming. Student project website.
+  </p>
+</footer>
+
+</body>
+</html>
